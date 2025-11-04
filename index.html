@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قلیان‌سرای روشن</title>
+  <style>
+    :root {
+      --main-color: #5c3a21;
+      --accent-color: #fffaf2;
+      --text-color: #2b2b2b;
+    }
+
+    body {
+      font-family: "Vazir", sans-serif;
+      margin: 0;
+      background-color: var(--accent-color);
+      color: var(--text-color);
+    }
+
+    header {
+      background-color: var(--main-color);
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd7a0;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h1, h2 {
+      color: var(--main-color);
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .item {
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 15px;
+      transition: transform 0.3s;
+    }
+
+    .item:hover {
+      transform: translateY(-5px);
+    }
+
+    .price {
+      color: #5c3a21;
+      font-weight: bold;
+      margin-top: 5px;
+    }
+
+    footer {
+      background-color: var(--main-color);
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+      margin-top: 30px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>قلیان‌سرای روشن</h1>
+    <nav>
+      <a href="#hookah-menu">منوی قلیان</a>
+      <a href="#breakfast-menu">منوی صبحانه</a>
+      <a href="#contact">ارتباط با ما</a>
+    </nav>
+  </header>
+
+  <section id="hookah-menu">
+    <h2>منوی قلیان</h2>
+    <div class="menu">
+      <div class="item">هاوایی (آناناس، نارگیل، دراگون)<div class="price">100 هزار تومان</div></div>
+      <div class="item">آریا (انگور سیاه، انار، آدامس)<div class="price">100 هزار تومان</div></div>
+      <div class="item">دراگون<div class="price">100 هزار تومان</div></div>
+      <div class="item">لاو<div class="price">100 هزار تومان</div></div>
+      <div class="item">موسکو<div class="price">100 هزار تومان</div></div>
+      <div class="item">نعنایخ<div class="price">100 هزار تومان</div></div>
+      <div class="item">دوسیب اماراتی<div class="price">100 هزار تومان</div></div>
+      <div class="item">بلوبری<div class="price">100 هزار تومان</div></div>
+      <div class="item">هندوانه یخ<div class="price">100 هزار تومان</div></div>
+      <div class="item">تمشک بستنی<div class="price">100 هزار تومان</div></div>
+      <div class="item">کاپوچینو<div class="price">100 هزار تومان</div></div>
+      <div class="item">لیمو نعنا<div class="price">100 هزار تومان</div></div>
+      <div class="item">دوسیب آلبالو<div class="price">100 هزار تومان</div></div>
+      <div class="item">آدامس<div class="price">100 هزار تومان</div></div>
+      <div class="item">دوسیب<div class="price">100 هزار تومان</div></div>
+      <div class="item">دژاوو<div class="price">100 هزار تومان</div></div>
+      <div class="item">آدامس کوهی<div class="price">100 هزار تومان</div></div>
+      <div class="item">لیمو ترش<div class="price">100 هزار تومان</div></div>
+      <div class="item">انگور سیاه<div class="price">100 هزار تومان</div></div>
+      <div class="item">پرتقال نعنا<div class="price">100 هزار تومان</div></div>
+      <div class="item">آدامس نعنا<div class="price">100 هزار تومان</div></div>
+      <div class="item">گل<div class="price">100 هزار تومان</div></div>
+      <div class="item">لیدی<div class="price">100 هزار تومان</div></div>
+      <div class="item">Lv69<div class="price">100 هزار تومان</div></div>
+      <div class="item">جوکر<div class="price">100 هزار تومان</div></div>
+      <div class="item">شلیل<div class="price">100 هزار تومان</div></div>
+      <div class="item">گل شلیل<div class="price">100 هزار تومان</div></div>
+      <div class="item">آلبالو<div class="price">100 هزار تومان</div></div>
+      <div class="item">آدامس دارچین<div class="price">100 هزار تومان</div></div>
+    </div>
+  </section>
+
+  <section id="breakfast-menu">
+    <h2>منوی صبحانه</h2>
+    <div class="menu">
+      <div class="item">🥓 سوسیس و تخم‌مرغ (۲ سوسیس + ۲ تخم‌مرغ)<div class="price">100 هزار تومان</div></div>
+      <div class="item">🍅 املت<div class="price">90 هزار تومان</div></div>
+      <div class="item">🐟 تن ماهی و تخم‌مرغ<div class="price">150 هزار تومان</div></div>
+      <div class="item">🫘 لوبیا و تخم‌مرغ<div class="price">150 هزار تومان</div></div>
+      <div class="item">🍳 نیمرو خالی<div class="price">50 هزار تومان</div></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>ارتباط با ما</h2>
+    <p>📍 آدرس: ...اخر خیابان رودکی روبه رو با خیابان متین جنب کوروش</p>
+    <p>📞 شماره تماس: +98 992 245 6503</p>
+    <p>📸 اینستاگرام: <a href="https://instagram.com/coffe.roshan" target="_blank">@coffe.roshan</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 قلیان‌سرای روشن - تمامی حقوق محفوظ است</p>
+  </footer>
+</body>
+</html>
